@@ -1,1 +1,1 @@
-Welcome to the veebiarendus-wp-karlerik.me wiki!
+Veebisait asub aadressil https://karlerik.me/
