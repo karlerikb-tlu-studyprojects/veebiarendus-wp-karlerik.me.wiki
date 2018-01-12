@@ -8,4 +8,4 @@ Lisainfo:
 Kuna minul jookseb leht digitaloceanis, lisasin uue recordi:
 1. digitalocean.com -> Networking
 2. domeenide alt valida oma domeen
-3. teha uus record, kus "hostname" on aadress koos www-ga (näiteks www.midagi.ee) ja "will direct to" alt valida oma droplet
+3. teha uus record, kus "hostname" on aadress koos www-ga (näiteks `www.midagi.ee`) ja "will direct to" alt valida oma droplet
