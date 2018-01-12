@@ -1,0 +1,1 @@
+Valitud [kujundusmall](https://wordpress.org/themes/square/) kuvab lehte mobiilsel seadmel piisavalt hästi ilma lisaseadistusteta.
