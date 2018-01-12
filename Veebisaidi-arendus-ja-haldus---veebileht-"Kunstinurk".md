@@ -1,1 +1,0 @@
-Veebileht asub aadressil https://karlerik.me/ 
