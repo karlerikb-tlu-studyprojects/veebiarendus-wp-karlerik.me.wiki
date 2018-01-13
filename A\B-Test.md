@@ -19,4 +19,8 @@ get_header();
 }
 wp_head();`
 
-[Originaalleht](https://karlerik.me/kontakt/) ja [Variatsioonileht](https://karlerik.me/kontaktvorm/)
+[Originaalleht](https://karlerik.me/kontakt/) ja [Variatsioonileht](https://karlerik.me/kontaktvorm/).
+
+![](https://github.com/karlerikb/veebiarendus-wp-karlerik.me/blob/master/abtest2.png)
+
+![](https://github.com/karlerikb/veebiarendus-wp-karlerik.me/blob/master/abtest3.png)
