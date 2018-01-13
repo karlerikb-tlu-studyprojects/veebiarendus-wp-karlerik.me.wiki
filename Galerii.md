@@ -8,3 +8,5 @@ Galerii saab luua dashboardis olles:
 Galerii kasutamine:
 * Uue postituse loomisel "Insert Photo Gallery"
 * Gallery alt valida oma loodud galerii
+
+Kasutan galeriid [tehtud tööde](https://karlerik.me/tehtud-tood/) all.
