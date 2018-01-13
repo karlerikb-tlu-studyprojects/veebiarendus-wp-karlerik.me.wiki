@@ -6,3 +6,5 @@ Post Type loomisel (või editimisel) tuleb aktiveerida kommentaaride sektsioon:
 
 Seejärel lubada individuaalsetel lehtedel kommentaarid:
 * `Discussions` all panna linnuke `Allow comments` ette
+
+Kommentaarid on custom post type [lehtede](https://karlerik.me/teos/the-fall/) all.
