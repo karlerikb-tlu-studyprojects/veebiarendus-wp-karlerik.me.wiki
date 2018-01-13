@@ -18,3 +18,5 @@ else
 get_header();
 }
 wp_head();`
+
+[Originaalleht](https://karlerik.me/kontakt/) ja [Variatsioonileht](https://karlerik.me/kontaktvorm/)
